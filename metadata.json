@@ -1,0 +1,7 @@
+{
+  "name": "Fluento",
+  "description": "A vibrant, AI-powered dictionary and language learning companion featuring context-aware definitions, image generation, and gamified study modes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
